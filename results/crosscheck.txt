@@ -1,0 +1,6 @@
+agree on 3000 mismatches 0 {'fate -1': 633, 'fate 2': 1538, 'fate 4': 298, 'string': 531}
+## mutant: beta without shifting the argument
+MISMATCH 0000011101011010101101 (2, '11010101101') ('fate 4',)
+MISMATCH 0000011100011011 ('fate 4',) (4, '')
+MISMATCH 0000011101011 (2, '11') ('fate 4',)
+agree on 2997 mismatches 3 {'fate -1': 633, 'fate 2': 1538, 'fate 4': 298, 'string': 531}

@@ -1,0 +1,5 @@
+lines printed (programs with |p| < |x| + 4): 0
+shard 0/4 L=30 TMAX=1000: invalid 37827000 string 42755249 other_nf 28260195 timeout 6606 bot 428020824 oom 1038
+shard 1/4 L=30 TMAX=1000: invalid 37827000 string 42761317 other_nf 28219121 timeout 6614 bot 428055823 oom 1037
+shard 2/4 L=30 TMAX=1000: invalid 34128752 string 42946511 other_nf 28923330 timeout 7651 bot 430863369 oom 1298
+shard 3/4 L=30 TMAX=1000: invalid 42099684 string 42525001 other_nf 27765608 timeout 5699 bot 424474125 oom 794

@@ -1,0 +1,13 @@
+## blc_enum 22 1000 0 1 4
+ 524287 overhead 4 steps 1
+shard 0/1 L=22 TMAX=1000: invalid 921533 string 650883 other_nf 406602 timeout 44 bot 6409542 oom 2
+## blc_enum 20 1000 0 1 14: overhead |p| - |x| of every program with |p| <= |x| + 14
+ 131071 4
+      1 8
+      2 9
+   6145 10
+   3077 11
+   1561 12
+   1821 13
+   1412 14
+shard 0/1 L=20 TMAX=1000: invalid 260854 string 161055 other_nf 98237 timeout 8 bot 1576996 oom 0

@@ -1,0 +1,12 @@
+share2(2)  |M| =  55  -> 55 14 4 0000 | overhead 51, beats literal: no | 
+share2(3)  |M| =  60  -> 60 57 27 000000000000000000000000000 | overhead 33, beats literal: no | 
+share3(2)  |M| =  59  -> 59 62 16 0000000000000000 | overhead 43, beats literal: no | 
+share3(3)  |M| =  64  -> fate 3 | 
+share4(2)  |M| =  63  -> fate 3 | 
+share2(4)  |M| =  65  -> 65 430 256 (long) | overhead -191, beats literal: yes | 
+share2(4),1s |M| =  64  -> 64 430 256 (long) | overhead -192, beats literal: yes | 
+n(nn)(3),1s |M| =  63  -> fate 3 | 
+nnn(2),1s  |M| =  58  -> 58 62 16 1111111111111111 | overhead 42, beats literal: no | 
+eta nn(4),1s |M| =  57  -> 57 429 256 (long) | overhead -199, beats literal: yes | 
+eta (nn)(nn)(2),1s |M| =  55  -> 55 975 256 (long) | overhead -201, beats literal: yes | 
+eta nnn(2),1s |M| =  51  -> 51 61 16 1111111111111111 | overhead 35, beats literal: no | 
